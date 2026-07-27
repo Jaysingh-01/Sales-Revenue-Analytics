@@ -1,0 +1,201 @@
+Customer_ID,Customer_Name,City,Segment,Region
+CUST-0001,Retail Buyer 1,Houston,Corporate,South
+CUST-0002,Retail Buyer 2,Miami,Consumer,South
+CUST-0003,Corporate Client 3,Chicago,Consumer,Midwest
+CUST-0004,Retail Buyer 4,Miami,Corporate,South
+CUST-0005,Retail Buyer 5,Miami,Corporate,South
+CUST-0006,Corporate Client 6,Los Angeles,Corporate,West
+CUST-0007,Retail Buyer 7,Chicago,Consumer,Midwest
+CUST-0008,Retail Buyer 8,Chicago,Consumer,Midwest
+CUST-0009,Corporate Client 9,Chicago,Corporate,Midwest
+CUST-0010,Retail Buyer 10,Miami,Home Office,South
+CUST-0011,Retail Buyer 11,Houston,Corporate,South
+CUST-0012,Corporate Client 12,Chicago,Home Office,Midwest
+CUST-0013,Retail Buyer 13,Seattle,Consumer,West
+CUST-0014,Retail Buyer 14,Miami,Corporate,South
+CUST-0015,Corporate Client 15,Los Angeles,Corporate,West
+CUST-0016,Retail Buyer 16,Houston,Consumer,South
+CUST-0017,Retail Buyer 17,Seattle,Consumer,West
+CUST-0018,Corporate Client 18,Seattle,Consumer,West
+CUST-0019,Retail Buyer 19,Los Angeles,Consumer,West
+CUST-0020,Retail Buyer 20,Houston,Consumer,South
+CUST-0021,Corporate Client 21,Miami,Consumer,South
+CUST-0022,Retail Buyer 22,New York,Corporate,East
+CUST-0023,Retail Buyer 23,Houston,Corporate,South
+CUST-0024,Corporate Client 24,Los Angeles,Corporate,West
+CUST-0025,Retail Buyer 25,Seattle,Home Office,West
+CUST-0026,Retail Buyer 26,Miami,Consumer,South
+CUST-0027,Corporate Client 27,Houston,Home Office,South
+CUST-0028,Retail Buyer 28,New York,Corporate,East
+CUST-0029,Retail Buyer 29,New York,Home Office,East
+CUST-0030,Corporate Client 30,Chicago,Consumer,Midwest
+CUST-0031,Retail Buyer 31,Chicago,Corporate,Midwest
+CUST-0032,Retail Buyer 32,Los Angeles,Consumer,West
+CUST-0033,Corporate Client 33,Houston,Consumer,South
+CUST-0034,Retail Buyer 34,Houston,Home Office,South
+CUST-0035,Retail Buyer 35,Seattle,Corporate,West
+CUST-0036,Corporate Client 36,Seattle,Corporate,West
+CUST-0037,Retail Buyer 37,Seattle,Consumer,West
+CUST-0038,Retail Buyer 38,Chicago,Home Office,Midwest
+CUST-0039,Corporate Client 39,Houston,Corporate,South
+CUST-0040,Retail Buyer 40,Houston,Corporate,South
+CUST-0041,Retail Buyer 41,New York,Home Office,East
+CUST-0042,Corporate Client 42,Chicago,Corporate,Midwest
+CUST-0043,Retail Buyer 43,Miami,Consumer,South
+CUST-0044,Retail Buyer 44,Chicago,Home Office,Midwest
+CUST-0045,Corporate Client 45,Miami,Consumer,South
+CUST-0046,Retail Buyer 46,New York,Consumer,East
+CUST-0047,Retail Buyer 47,Los Angeles,Corporate,West
+CUST-0048,Corporate Client 48,Houston,Consumer,South
+CUST-0049,Retail Buyer 49,New York,Consumer,East
+CUST-0050,Retail Buyer 50,Houston,Corporate,South
+CUST-0051,Corporate Client 51,Seattle,Corporate,West
+CUST-0052,Retail Buyer 52,Los Angeles,Home Office,West
+CUST-0053,Retail Buyer 53,Los Angeles,Consumer,West
+CUST-0054,Corporate Client 54,New York,Corporate,East
+CUST-0055,Retail Buyer 55,Los Angeles,Home Office,West
+CUST-0056,Retail Buyer 56,Miami,Home Office,South
+CUST-0057,Corporate Client 57,Los Angeles,Consumer,West
+CUST-0058,Retail Buyer 58,Houston,Home Office,South
+CUST-0059,Retail Buyer 59,Houston,Corporate,South
+CUST-0060,Corporate Client 60,Houston,Corporate,South
+CUST-0061,Retail Buyer 61,Houston,Consumer,South
+CUST-0062,Retail Buyer 62,Miami,Home Office,South
+CUST-0063,Corporate Client 63,Chicago,Home Office,Midwest
+CUST-0064,Retail Buyer 64,Seattle,Consumer,West
+CUST-0065,Retail Buyer 65,New York,Home Office,East
+CUST-0066,Corporate Client 66,Houston,Home Office,South
+CUST-0067,Retail Buyer 67,Los Angeles,Home Office,West
+CUST-0068,Retail Buyer 68,Houston,Consumer,South
+CUST-0069,Corporate Client 69,Los Angeles,Consumer,West
+CUST-0070,Retail Buyer 70,Seattle,Consumer,West
+CUST-0071,Retail Buyer 71,Seattle,Corporate,West
+CUST-0072,Corporate Client 72,Seattle,Home Office,West
+CUST-0073,Retail Buyer 73,Los Angeles,Home Office,West
+CUST-0074,Retail Buyer 74,Houston,Corporate,South
+CUST-0075,Corporate Client 75,Seattle,Corporate,West
+CUST-0076,Retail Buyer 76,Miami,Consumer,South
+CUST-0077,Retail Buyer 77,Los Angeles,Consumer,West
+CUST-0078,Corporate Client 78,Los Angeles,Home Office,West
+CUST-0079,Retail Buyer 79,Houston,Corporate,South
+CUST-0080,Retail Buyer 80,Los Angeles,Corporate,West
+CUST-0081,Corporate Client 81,Los Angeles,Consumer,West
+CUST-0082,Retail Buyer 82,Seattle,Corporate,West
+CUST-0083,Retail Buyer 83,Houston,Corporate,South
+CUST-0084,Corporate Client 84,Seattle,Consumer,West
+CUST-0085,Retail Buyer 85,Seattle,Consumer,West
+CUST-0086,Retail Buyer 86,Houston,Corporate,South
+CUST-0087,Corporate Client 87,New York,Consumer,East
+CUST-0088,Retail Buyer 88,Seattle,Consumer,West
+CUST-0089,Retail Buyer 89,Miami,Consumer,South
+CUST-0090,Corporate Client 90,Miami,Corporate,South
+CUST-0091,Retail Buyer 91,Los Angeles,Consumer,West
+CUST-0092,Retail Buyer 92,Miami,Home Office,South
+CUST-0093,Corporate Client 93,Los Angeles,Consumer,West
+CUST-0094,Retail Buyer 94,New York,Home Office,East
+CUST-0095,Retail Buyer 95,Houston,Consumer,South
+CUST-0096,Corporate Client 96,Houston,Corporate,South
+CUST-0097,Retail Buyer 97,Houston,Consumer,South
+CUST-0098,Retail Buyer 98,Miami,Consumer,South
+CUST-0099,Corporate Client 99,New York,Home Office,East
+CUST-0100,Retail Buyer 100,Miami,Corporate,South
+CUST-0101,Retail Buyer 101,Miami,Consumer,South
+CUST-0102,Corporate Client 102,New York,Consumer,East
+CUST-0103,Retail Buyer 103,New York,Consumer,East
+CUST-0104,Retail Buyer 104,New York,Corporate,East
+CUST-0105,Corporate Client 105,New York,Home Office,East
+CUST-0106,Retail Buyer 106,Houston,Consumer,South
+CUST-0107,Retail Buyer 107,Chicago,Corporate,Midwest
+CUST-0108,Corporate Client 108,Chicago,Home Office,Midwest
+CUST-0109,Retail Buyer 109,New York,Consumer,East
+CUST-0110,Retail Buyer 110,Chicago,Home Office,Midwest
+CUST-0111,Corporate Client 111,Chicago,Corporate,Midwest
+CUST-0112,Retail Buyer 112,New York,Consumer,East
+CUST-0113,Retail Buyer 113,Chicago,Consumer,Midwest
+CUST-0114,Corporate Client 114,Miami,Home Office,South
+CUST-0115,Retail Buyer 115,Los Angeles,Corporate,West
+CUST-0116,Retail Buyer 116,Los Angeles,Corporate,West
+CUST-0117,Corporate Client 117,New York,Corporate,East
+CUST-0118,Retail Buyer 118,Houston,Corporate,South
+CUST-0119,Retail Buyer 119,New York,Consumer,East
+CUST-0120,Corporate Client 120,Houston,Corporate,South
+CUST-0121,Retail Buyer 121,Los Angeles,Corporate,West
+CUST-0122,Retail Buyer 122,New York,Home Office,East
+CUST-0123,Corporate Client 123,Seattle,Home Office,West
+CUST-0124,Retail Buyer 124,Miami,Corporate,South
+CUST-0125,Retail Buyer 125,Chicago,Corporate,Midwest
+CUST-0126,Corporate Client 126,Houston,Consumer,South
+CUST-0127,Retail Buyer 127,Seattle,Corporate,West
+CUST-0128,Retail Buyer 128,Chicago,Corporate,Midwest
+CUST-0129,Corporate Client 129,Chicago,Corporate,Midwest
+CUST-0130,Retail Buyer 130,New York,Corporate,East
+CUST-0131,Retail Buyer 131,Chicago,Home Office,Midwest
+CUST-0132,Corporate Client 132,Miami,Corporate,South
+CUST-0133,Retail Buyer 133,Seattle,Consumer,West
+CUST-0134,Retail Buyer 134,Chicago,Consumer,Midwest
+CUST-0135,Corporate Client 135,New York,Corporate,East
+CUST-0136,Retail Buyer 136,Miami,Consumer,South
+CUST-0137,Retail Buyer 137,Los Angeles,Corporate,West
+CUST-0138,Corporate Client 138,Seattle,Consumer,West
+CUST-0139,Retail Buyer 139,Chicago,Corporate,Midwest
+CUST-0140,Retail Buyer 140,New York,Corporate,East
+CUST-0141,Corporate Client 141,Los Angeles,Consumer,West
+CUST-0142,Retail Buyer 142,Los Angeles,Corporate,West
+CUST-0143,Retail Buyer 143,Houston,Corporate,South
+CUST-0144,Corporate Client 144,Miami,Corporate,South
+CUST-0145,Retail Buyer 145,Chicago,Corporate,Midwest
+CUST-0146,Retail Buyer 146,New York,Home Office,East
+CUST-0147,Corporate Client 147,Houston,Corporate,South
+CUST-0148,Retail Buyer 148,Miami,Consumer,South
+CUST-0149,Retail Buyer 149,Houston,Consumer,South
+CUST-0150,Corporate Client 150,Seattle,Consumer,West
+CUST-0151,Retail Buyer 151,Miami,Corporate,South
+CUST-0152,Retail Buyer 152,Miami,Corporate,South
+CUST-0153,Corporate Client 153,Chicago,Home Office,Midwest
+CUST-0154,Retail Buyer 154,Miami,Home Office,South
+CUST-0155,Retail Buyer 155,Houston,Home Office,South
+CUST-0156,Corporate Client 156,Miami,Corporate,South
+CUST-0157,Retail Buyer 157,Chicago,Corporate,Midwest
+CUST-0158,Retail Buyer 158,Chicago,Corporate,Midwest
+CUST-0159,Corporate Client 159,Seattle,Consumer,West
+CUST-0160,Retail Buyer 160,Houston,Corporate,South
+CUST-0161,Retail Buyer 161,Los Angeles,Home Office,West
+CUST-0162,Corporate Client 162,Los Angeles,Corporate,West
+CUST-0163,Retail Buyer 163,Miami,Home Office,South
+CUST-0164,Retail Buyer 164,Seattle,Consumer,West
+CUST-0165,Corporate Client 165,New York,Home Office,East
+CUST-0166,Retail Buyer 166,Miami,Corporate,South
+CUST-0167,Retail Buyer 167,Seattle,Consumer,West
+CUST-0168,Corporate Client 168,Houston,Consumer,South
+CUST-0169,Retail Buyer 169,Houston,Corporate,South
+CUST-0170,Retail Buyer 170,Houston,Corporate,South
+CUST-0171,Corporate Client 171,Houston,Home Office,South
+CUST-0172,Retail Buyer 172,Houston,Consumer,South
+CUST-0173,Retail Buyer 173,Seattle,Corporate,West
+CUST-0174,Corporate Client 174,Seattle,Corporate,West
+CUST-0175,Retail Buyer 175,Chicago,Consumer,Midwest
+CUST-0176,Retail Buyer 176,Los Angeles,Consumer,West
+CUST-0177,Corporate Client 177,Houston,Corporate,South
+CUST-0178,Retail Buyer 178,New York,Corporate,East
+CUST-0179,Retail Buyer 179,Seattle,Corporate,West
+CUST-0180,Corporate Client 180,New York,Consumer,East
+CUST-0181,Retail Buyer 181,New York,Consumer,East
+CUST-0182,Retail Buyer 182,New York,Corporate,East
+CUST-0183,Corporate Client 183,Chicago,Home Office,Midwest
+CUST-0184,Retail Buyer 184,Seattle,Consumer,West
+CUST-0185,Retail Buyer 185,New York,Corporate,East
+CUST-0186,Corporate Client 186,Houston,Corporate,South
+CUST-0187,Retail Buyer 187,Miami,Corporate,South
+CUST-0188,Retail Buyer 188,New York,Home Office,East
+CUST-0189,Corporate Client 189,Chicago,Consumer,Midwest
+CUST-0190,Retail Buyer 190,Seattle,Consumer,West
+CUST-0191,Retail Buyer 191,Chicago,Consumer,Midwest
+CUST-0192,Corporate Client 192,New York,Consumer,East
+CUST-0193,Retail Buyer 193,Seattle,Consumer,West
+CUST-0194,Retail Buyer 194,Miami,Corporate,South
+CUST-0195,Corporate Client 195,New York,Consumer,East
+CUST-0196,Retail Buyer 196,Chicago,Corporate,Midwest
+CUST-0197,Retail Buyer 197,Los Angeles,Corporate,West
+CUST-0198,Corporate Client 198,Houston,Corporate,South
+CUST-0199,Retail Buyer 199,Chicago,Corporate,Midwest
+CUST-0200,Retail Buyer 200,Seattle,Corporate,West

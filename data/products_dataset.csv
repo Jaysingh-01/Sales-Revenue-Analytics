@@ -1,0 +1,21 @@
+Product_ID,Product_Name,Category,Price
+PROD-001,Monitor,Electronics,79.5
+PROD-002,Keyboard,Electronics,196.41
+PROD-003,Mouse,Electronics,55.68
+PROD-004,Docking Station,Electronics,28.0
+PROD-005,Headphones,Electronics,158.59
+PROD-006,Binder,Office Supplies,41.31
+PROD-007,Paper Pack,Office Supplies,20.58
+PROD-008,Pens Set,Office Supplies,25.91
+PROD-009,Stapler,Office Supplies,34.24
+PROD-010,Desk Organizer,Office Supplies,7.16
+PROD-011,Ergonomic Chair,Furniture,431.18
+PROD-012,Desk Lamp,Furniture,408.07
+PROD-013,Standing Desk,Furniture,176.53
+PROD-014,Bookcase,Furniture,85.66
+PROD-015,Filing Cabinet,Furniture,425.37
+PROD-016,Cloud Server License,Technology,475.68
+PROD-017,Biometric Scanner,Technology,500.6
+PROD-018,WAF Router,Technology,594.58
+PROD-019,Backup Drive,Technology,550.3
+PROD-020,IP Phone,Technology,763.53
