@@ -1,201 +1,401 @@
 Customer_ID,Customer_Name,City,Segment,Region
-CUST-0001,Retail Buyer 1,Houston,Corporate,South
-CUST-0002,Retail Buyer 2,Miami,Consumer,South
-CUST-0003,Corporate Client 3,Chicago,Consumer,Midwest
-CUST-0004,Retail Buyer 4,Miami,Corporate,South
-CUST-0005,Retail Buyer 5,Miami,Corporate,South
-CUST-0006,Corporate Client 6,Los Angeles,Corporate,West
-CUST-0007,Retail Buyer 7,Chicago,Consumer,Midwest
-CUST-0008,Retail Buyer 8,Chicago,Consumer,Midwest
-CUST-0009,Corporate Client 9,Chicago,Corporate,Midwest
-CUST-0010,Retail Buyer 10,Miami,Home Office,South
-CUST-0011,Retail Buyer 11,Houston,Corporate,South
-CUST-0012,Corporate Client 12,Chicago,Home Office,Midwest
-CUST-0013,Retail Buyer 13,Seattle,Consumer,West
-CUST-0014,Retail Buyer 14,Miami,Corporate,South
-CUST-0015,Corporate Client 15,Los Angeles,Corporate,West
-CUST-0016,Retail Buyer 16,Houston,Consumer,South
-CUST-0017,Retail Buyer 17,Seattle,Consumer,West
-CUST-0018,Corporate Client 18,Seattle,Consumer,West
-CUST-0019,Retail Buyer 19,Los Angeles,Consumer,West
-CUST-0020,Retail Buyer 20,Houston,Consumer,South
-CUST-0021,Corporate Client 21,Miami,Consumer,South
-CUST-0022,Retail Buyer 22,New York,Corporate,East
-CUST-0023,Retail Buyer 23,Houston,Corporate,South
-CUST-0024,Corporate Client 24,Los Angeles,Corporate,West
-CUST-0025,Retail Buyer 25,Seattle,Home Office,West
-CUST-0026,Retail Buyer 26,Miami,Consumer,South
-CUST-0027,Corporate Client 27,Houston,Home Office,South
-CUST-0028,Retail Buyer 28,New York,Corporate,East
-CUST-0029,Retail Buyer 29,New York,Home Office,East
-CUST-0030,Corporate Client 30,Chicago,Consumer,Midwest
-CUST-0031,Retail Buyer 31,Chicago,Corporate,Midwest
-CUST-0032,Retail Buyer 32,Los Angeles,Consumer,West
-CUST-0033,Corporate Client 33,Houston,Consumer,South
-CUST-0034,Retail Buyer 34,Houston,Home Office,South
-CUST-0035,Retail Buyer 35,Seattle,Corporate,West
-CUST-0036,Corporate Client 36,Seattle,Corporate,West
-CUST-0037,Retail Buyer 37,Seattle,Consumer,West
-CUST-0038,Retail Buyer 38,Chicago,Home Office,Midwest
-CUST-0039,Corporate Client 39,Houston,Corporate,South
-CUST-0040,Retail Buyer 40,Houston,Corporate,South
-CUST-0041,Retail Buyer 41,New York,Home Office,East
-CUST-0042,Corporate Client 42,Chicago,Corporate,Midwest
-CUST-0043,Retail Buyer 43,Miami,Consumer,South
-CUST-0044,Retail Buyer 44,Chicago,Home Office,Midwest
-CUST-0045,Corporate Client 45,Miami,Consumer,South
-CUST-0046,Retail Buyer 46,New York,Consumer,East
-CUST-0047,Retail Buyer 47,Los Angeles,Corporate,West
-CUST-0048,Corporate Client 48,Houston,Consumer,South
-CUST-0049,Retail Buyer 49,New York,Consumer,East
-CUST-0050,Retail Buyer 50,Houston,Corporate,South
-CUST-0051,Corporate Client 51,Seattle,Corporate,West
-CUST-0052,Retail Buyer 52,Los Angeles,Home Office,West
-CUST-0053,Retail Buyer 53,Los Angeles,Consumer,West
-CUST-0054,Corporate Client 54,New York,Corporate,East
-CUST-0055,Retail Buyer 55,Los Angeles,Home Office,West
-CUST-0056,Retail Buyer 56,Miami,Home Office,South
-CUST-0057,Corporate Client 57,Los Angeles,Consumer,West
-CUST-0058,Retail Buyer 58,Houston,Home Office,South
-CUST-0059,Retail Buyer 59,Houston,Corporate,South
-CUST-0060,Corporate Client 60,Houston,Corporate,South
-CUST-0061,Retail Buyer 61,Houston,Consumer,South
-CUST-0062,Retail Buyer 62,Miami,Home Office,South
-CUST-0063,Corporate Client 63,Chicago,Home Office,Midwest
-CUST-0064,Retail Buyer 64,Seattle,Consumer,West
-CUST-0065,Retail Buyer 65,New York,Home Office,East
-CUST-0066,Corporate Client 66,Houston,Home Office,South
-CUST-0067,Retail Buyer 67,Los Angeles,Home Office,West
-CUST-0068,Retail Buyer 68,Houston,Consumer,South
-CUST-0069,Corporate Client 69,Los Angeles,Consumer,West
-CUST-0070,Retail Buyer 70,Seattle,Consumer,West
-CUST-0071,Retail Buyer 71,Seattle,Corporate,West
-CUST-0072,Corporate Client 72,Seattle,Home Office,West
-CUST-0073,Retail Buyer 73,Los Angeles,Home Office,West
-CUST-0074,Retail Buyer 74,Houston,Corporate,South
-CUST-0075,Corporate Client 75,Seattle,Corporate,West
-CUST-0076,Retail Buyer 76,Miami,Consumer,South
-CUST-0077,Retail Buyer 77,Los Angeles,Consumer,West
-CUST-0078,Corporate Client 78,Los Angeles,Home Office,West
-CUST-0079,Retail Buyer 79,Houston,Corporate,South
-CUST-0080,Retail Buyer 80,Los Angeles,Corporate,West
-CUST-0081,Corporate Client 81,Los Angeles,Consumer,West
-CUST-0082,Retail Buyer 82,Seattle,Corporate,West
-CUST-0083,Retail Buyer 83,Houston,Corporate,South
-CUST-0084,Corporate Client 84,Seattle,Consumer,West
-CUST-0085,Retail Buyer 85,Seattle,Consumer,West
-CUST-0086,Retail Buyer 86,Houston,Corporate,South
-CUST-0087,Corporate Client 87,New York,Consumer,East
-CUST-0088,Retail Buyer 88,Seattle,Consumer,West
-CUST-0089,Retail Buyer 89,Miami,Consumer,South
-CUST-0090,Corporate Client 90,Miami,Corporate,South
-CUST-0091,Retail Buyer 91,Los Angeles,Consumer,West
-CUST-0092,Retail Buyer 92,Miami,Home Office,South
-CUST-0093,Corporate Client 93,Los Angeles,Consumer,West
-CUST-0094,Retail Buyer 94,New York,Home Office,East
-CUST-0095,Retail Buyer 95,Houston,Consumer,South
-CUST-0096,Corporate Client 96,Houston,Corporate,South
-CUST-0097,Retail Buyer 97,Houston,Consumer,South
-CUST-0098,Retail Buyer 98,Miami,Consumer,South
-CUST-0099,Corporate Client 99,New York,Home Office,East
-CUST-0100,Retail Buyer 100,Miami,Corporate,South
-CUST-0101,Retail Buyer 101,Miami,Consumer,South
-CUST-0102,Corporate Client 102,New York,Consumer,East
-CUST-0103,Retail Buyer 103,New York,Consumer,East
-CUST-0104,Retail Buyer 104,New York,Corporate,East
-CUST-0105,Corporate Client 105,New York,Home Office,East
-CUST-0106,Retail Buyer 106,Houston,Consumer,South
-CUST-0107,Retail Buyer 107,Chicago,Corporate,Midwest
-CUST-0108,Corporate Client 108,Chicago,Home Office,Midwest
-CUST-0109,Retail Buyer 109,New York,Consumer,East
-CUST-0110,Retail Buyer 110,Chicago,Home Office,Midwest
-CUST-0111,Corporate Client 111,Chicago,Corporate,Midwest
-CUST-0112,Retail Buyer 112,New York,Consumer,East
-CUST-0113,Retail Buyer 113,Chicago,Consumer,Midwest
-CUST-0114,Corporate Client 114,Miami,Home Office,South
-CUST-0115,Retail Buyer 115,Los Angeles,Corporate,West
-CUST-0116,Retail Buyer 116,Los Angeles,Corporate,West
-CUST-0117,Corporate Client 117,New York,Corporate,East
-CUST-0118,Retail Buyer 118,Houston,Corporate,South
-CUST-0119,Retail Buyer 119,New York,Consumer,East
-CUST-0120,Corporate Client 120,Houston,Corporate,South
-CUST-0121,Retail Buyer 121,Los Angeles,Corporate,West
-CUST-0122,Retail Buyer 122,New York,Home Office,East
-CUST-0123,Corporate Client 123,Seattle,Home Office,West
-CUST-0124,Retail Buyer 124,Miami,Corporate,South
-CUST-0125,Retail Buyer 125,Chicago,Corporate,Midwest
-CUST-0126,Corporate Client 126,Houston,Consumer,South
-CUST-0127,Retail Buyer 127,Seattle,Corporate,West
-CUST-0128,Retail Buyer 128,Chicago,Corporate,Midwest
-CUST-0129,Corporate Client 129,Chicago,Corporate,Midwest
-CUST-0130,Retail Buyer 130,New York,Corporate,East
-CUST-0131,Retail Buyer 131,Chicago,Home Office,Midwest
-CUST-0132,Corporate Client 132,Miami,Corporate,South
-CUST-0133,Retail Buyer 133,Seattle,Consumer,West
-CUST-0134,Retail Buyer 134,Chicago,Consumer,Midwest
-CUST-0135,Corporate Client 135,New York,Corporate,East
-CUST-0136,Retail Buyer 136,Miami,Consumer,South
-CUST-0137,Retail Buyer 137,Los Angeles,Corporate,West
-CUST-0138,Corporate Client 138,Seattle,Consumer,West
-CUST-0139,Retail Buyer 139,Chicago,Corporate,Midwest
-CUST-0140,Retail Buyer 140,New York,Corporate,East
-CUST-0141,Corporate Client 141,Los Angeles,Consumer,West
-CUST-0142,Retail Buyer 142,Los Angeles,Corporate,West
-CUST-0143,Retail Buyer 143,Houston,Corporate,South
-CUST-0144,Corporate Client 144,Miami,Corporate,South
-CUST-0145,Retail Buyer 145,Chicago,Corporate,Midwest
-CUST-0146,Retail Buyer 146,New York,Home Office,East
-CUST-0147,Corporate Client 147,Houston,Corporate,South
-CUST-0148,Retail Buyer 148,Miami,Consumer,South
-CUST-0149,Retail Buyer 149,Houston,Consumer,South
-CUST-0150,Corporate Client 150,Seattle,Consumer,West
-CUST-0151,Retail Buyer 151,Miami,Corporate,South
-CUST-0152,Retail Buyer 152,Miami,Corporate,South
-CUST-0153,Corporate Client 153,Chicago,Home Office,Midwest
-CUST-0154,Retail Buyer 154,Miami,Home Office,South
-CUST-0155,Retail Buyer 155,Houston,Home Office,South
-CUST-0156,Corporate Client 156,Miami,Corporate,South
-CUST-0157,Retail Buyer 157,Chicago,Corporate,Midwest
-CUST-0158,Retail Buyer 158,Chicago,Corporate,Midwest
-CUST-0159,Corporate Client 159,Seattle,Consumer,West
-CUST-0160,Retail Buyer 160,Houston,Corporate,South
-CUST-0161,Retail Buyer 161,Los Angeles,Home Office,West
-CUST-0162,Corporate Client 162,Los Angeles,Corporate,West
-CUST-0163,Retail Buyer 163,Miami,Home Office,South
-CUST-0164,Retail Buyer 164,Seattle,Consumer,West
-CUST-0165,Corporate Client 165,New York,Home Office,East
-CUST-0166,Retail Buyer 166,Miami,Corporate,South
-CUST-0167,Retail Buyer 167,Seattle,Consumer,West
-CUST-0168,Corporate Client 168,Houston,Consumer,South
-CUST-0169,Retail Buyer 169,Houston,Corporate,South
-CUST-0170,Retail Buyer 170,Houston,Corporate,South
-CUST-0171,Corporate Client 171,Houston,Home Office,South
-CUST-0172,Retail Buyer 172,Houston,Consumer,South
-CUST-0173,Retail Buyer 173,Seattle,Corporate,West
-CUST-0174,Corporate Client 174,Seattle,Corporate,West
-CUST-0175,Retail Buyer 175,Chicago,Consumer,Midwest
-CUST-0176,Retail Buyer 176,Los Angeles,Consumer,West
-CUST-0177,Corporate Client 177,Houston,Corporate,South
-CUST-0178,Retail Buyer 178,New York,Corporate,East
-CUST-0179,Retail Buyer 179,Seattle,Corporate,West
-CUST-0180,Corporate Client 180,New York,Consumer,East
-CUST-0181,Retail Buyer 181,New York,Consumer,East
-CUST-0182,Retail Buyer 182,New York,Corporate,East
-CUST-0183,Corporate Client 183,Chicago,Home Office,Midwest
-CUST-0184,Retail Buyer 184,Seattle,Consumer,West
-CUST-0185,Retail Buyer 185,New York,Corporate,East
-CUST-0186,Corporate Client 186,Houston,Corporate,South
-CUST-0187,Retail Buyer 187,Miami,Corporate,South
-CUST-0188,Retail Buyer 188,New York,Home Office,East
-CUST-0189,Corporate Client 189,Chicago,Consumer,Midwest
-CUST-0190,Retail Buyer 190,Seattle,Consumer,West
-CUST-0191,Retail Buyer 191,Chicago,Consumer,Midwest
-CUST-0192,Corporate Client 192,New York,Consumer,East
-CUST-0193,Retail Buyer 193,Seattle,Consumer,West
-CUST-0194,Retail Buyer 194,Miami,Corporate,South
-CUST-0195,Corporate Client 195,New York,Consumer,East
-CUST-0196,Retail Buyer 196,Chicago,Corporate,Midwest
-CUST-0197,Retail Buyer 197,Los Angeles,Corporate,West
-CUST-0198,Corporate Client 198,Houston,Corporate,South
-CUST-0199,Retail Buyer 199,Chicago,Corporate,Midwest
-CUST-0200,Retail Buyer 200,Seattle,Corporate,West
+CUST-0001,Cedar Systems,Chicago,Corporate,Central
+CUST-0002,Rohan White,Washington,Home Office,East
+CUST-0003,Grace Moore,Minneapolis,Consumer,Central
+CUST-0004,Pioneer Group,Charlotte,Corporate,South
+CUST-0005,Liam Anderson,Denver,Consumer,West
+CUST-0006,Blue Ridge Partners,Charlotte,Corporate,South
+CUST-0007,Priya Lee,Seattle,Home Office,West
+CUST-0008,Horizon Labs,New York,Corporate,East
+CUST-0009,Metro Industries,Boston,Corporate,East
+CUST-0010,Nora Smith,San Francisco,Consumer,West
+CUST-0011,Rohan Moore,Boston,Consumer,East
+CUST-0012,Northwind Partners,Dallas,Corporate,Central
+CUST-0013,Chloe Martin,Detroit,Consumer,Central
+CUST-0014,Henry Brown,Seattle,Consumer,West
+CUST-0015,Henry Sharma,Washington,Consumer,East
+CUST-0016,Horizon Partners,Dallas,Small Business,Central
+CUST-0017,Apex Solutions,Los Angeles,Corporate,West
+CUST-0018,Blue Ridge Industries,Minneapolis,Corporate,Central
+CUST-0019,Silverline Labs,Chicago,Corporate,Central
+CUST-0020,Benjamin Miller,Boston,Consumer,East
+CUST-0021,Orion Industries,New York,Corporate,East
+CUST-0022,Sophia Walker,Boston,Consumer,East
+CUST-0023,Harbor Industries,Dallas,Corporate,Central
+CUST-0024,Evergreen Group,Los Angeles,Small Business,West
+CUST-0025,Chloe White,Philadelphia,Consumer,East
+CUST-0026,Cedar Systems,New York,Corporate,East
+CUST-0027,Summit Group,Chicago,Corporate,Central
+CUST-0028,Isabella Clark,Chicago,Consumer,Central
+CUST-0029,Lucas Walker,Boston,Home Office,East
+CUST-0030,Rohan Garcia,Washington,Home Office,East
+CUST-0031,Granite Partners,Chicago,Corporate,Central
+CUST-0032,Blue Ridge Consulting,Houston,Corporate,South
+CUST-0033,Silverline Partners,Boston,Corporate,East
+CUST-0034,Lakeside Consulting,Detroit,Small Business,Central
+CUST-0035,Blue Ridge Consulting,Minneapolis,Corporate,Central
+CUST-0036,Liam Patel,San Francisco,Consumer,West
+CUST-0037,Rohan Johnson,Los Angeles,Consumer,West
+CUST-0038,Amelia Clark,Philadelphia,Home Office,East
+CUST-0039,Vertex Solutions,Los Angeles,Corporate,West
+CUST-0040,Orion Solutions,Los Angeles,Small Business,West
+CUST-0041,Cedar Systems,Los Angeles,Corporate,West
+CUST-0042,Amelia Clark,San Francisco,Consumer,West
+CUST-0043,Bright Solutions,San Francisco,Corporate,West
+CUST-0044,Henry Miller,Atlanta,Consumer,South
+CUST-0045,Summit Partners,New York,Corporate,East
+CUST-0046,Evergreen Group,Chicago,Small Business,Central
+CUST-0047,Sophia Sharma,Houston,Consumer,South
+CUST-0048,Silverline Labs,Denver,Small Business,West
+CUST-0049,Evelyn Garcia,Seattle,Home Office,West
+CUST-0050,Harper Patel,New York,Home Office,East
+CUST-0051,Orion Systems,New York,Corporate,East
+CUST-0052,Samuel Brown,Dallas,Home Office,Central
+CUST-0053,Aarav Harris,San Francisco,Consumer,West
+CUST-0054,Evelyn White,Seattle,Consumer,West
+CUST-0055,David Brown,New York,Home Office,East
+CUST-0056,Emma White,Houston,Consumer,South
+CUST-0057,Apex Partners,San Francisco,Small Business,West
+CUST-0058,Isabella Moore,Minneapolis,Home Office,Central
+CUST-0059,Ava Brown,Boston,Consumer,East
+CUST-0060,Emma Garcia,Minneapolis,Consumer,Central
+CUST-0061,Cedar Partners,Dallas,Corporate,Central
+CUST-0062,Horizon Industries,Chicago,Small Business,Central
+CUST-0063,Liam Davis,Washington,Home Office,East
+CUST-0064,Vertex Group,Denver,Corporate,West
+CUST-0065,James Sharma,Philadelphia,Home Office,East
+CUST-0066,Benjamin White,Chicago,Consumer,Central
+CUST-0067,Noah Anderson,Los Angeles,Home Office,West
+CUST-0068,Metro Consulting,Dallas,Corporate,Central
+CUST-0069,Mason Martin,Boston,Consumer,East
+CUST-0070,Horizon Industries,Philadelphia,Corporate,East
+CUST-0071,Bright Group,Houston,Corporate,South
+CUST-0072,Pioneer Systems,Denver,Corporate,West
+CUST-0073,Mason Brown,Denver,Consumer,West
+CUST-0074,Daniel Lee,Chicago,Consumer,Central
+CUST-0075,Ava Martin,San Francisco,Consumer,West
+CUST-0076,Isabella Anderson,New York,Home Office,East
+CUST-0077,Priya Johnson,Philadelphia,Consumer,East
+CUST-0078,Aarav Martin,New York,Consumer,East
+CUST-0079,Horizon Group,Denver,Corporate,West
+CUST-0080,Vertex Industries,Denver,Small Business,West
+CUST-0081,Samuel Brown,New York,Consumer,East
+CUST-0082,Bright Partners,Los Angeles,Corporate,West
+CUST-0083,Metro Solutions,Los Angeles,Corporate,West
+CUST-0084,Grace Jackson,New York,Home Office,East
+CUST-0085,Sophia Clark,Miami,Home Office,South
+CUST-0086,Horizon Consulting,Dallas,Corporate,Central
+CUST-0087,Vertex Labs,Washington,Corporate,East
+CUST-0088,Grace Jackson,Seattle,Consumer,West
+CUST-0089,Priya Moore,New York,Consumer,East
+CUST-0090,Arjun Taylor,Boston,Consumer,East
+CUST-0091,Ava Jackson,Los Angeles,Consumer,West
+CUST-0092,Mason Lee,Miami,Home Office,South
+CUST-0093,Orion Industries,San Francisco,Corporate,West
+CUST-0094,Evergreen Industries,Minneapolis,Corporate,Central
+CUST-0095,Apex Partners,Philadelphia,Small Business,East
+CUST-0096,Rohan Clark,Atlanta,Consumer,South
+CUST-0097,Silverline Solutions,Philadelphia,Small Business,East
+CUST-0098,David Patel,Washington,Home Office,East
+CUST-0099,Orion Industries,Denver,Small Business,West
+CUST-0100,Orion Solutions,New York,Corporate,East
+CUST-0101,Emma Anderson,Chicago,Consumer,Central
+CUST-0102,Silverline Industries,Denver,Corporate,West
+CUST-0103,Bright Consulting,Chicago,Corporate,Central
+CUST-0104,Zoe White,New York,Consumer,East
+CUST-0105,Metro Industries,Chicago,Corporate,Central
+CUST-0106,Rohan Martin,Denver,Home Office,West
+CUST-0107,Harper Miller,Boston,Consumer,East
+CUST-0108,Noah Anderson,Boston,Home Office,East
+CUST-0109,Summit Labs,Denver,Small Business,West
+CUST-0110,Metro Solutions,Detroit,Corporate,Central
+CUST-0111,Lakeside Systems,Miami,Small Business,South
+CUST-0112,Summit Solutions,Houston,Corporate,South
+CUST-0113,Silverline Solutions,Los Angeles,Corporate,West
+CUST-0114,Priya Clark,Miami,Consumer,South
+CUST-0115,Harper Walker,Seattle,Consumer,West
+CUST-0116,Chloe Sharma,Washington,Home Office,East
+CUST-0117,Apex Solutions,Philadelphia,Small Business,East
+CUST-0118,Orion Consulting,Chicago,Corporate,Central
+CUST-0119,Sophia Brown,Miami,Consumer,South
+CUST-0120,Noah Sharma,Dallas,Consumer,Central
+CUST-0121,Aarav Sharma,Chicago,Consumer,Central
+CUST-0122,Apex Systems,Los Angeles,Small Business,West
+CUST-0123,Rohan Martin,Charlotte,Consumer,South
+CUST-0124,Metro Industries,Dallas,Corporate,Central
+CUST-0125,Emma Johnson,Philadelphia,Consumer,East
+CUST-0126,Harbor Solutions,Dallas,Corporate,Central
+CUST-0127,Apex Partners,New York,Small Business,East
+CUST-0128,Mason White,Minneapolis,Home Office,Central
+CUST-0129,Apex Solutions,New York,Corporate,East
+CUST-0130,Samuel Davis,Chicago,Consumer,Central
+CUST-0131,Amelia Moore,Philadelphia,Home Office,East
+CUST-0132,Horizon Labs,Chicago,Corporate,Central
+CUST-0133,Arjun Anderson,Atlanta,Consumer,South
+CUST-0134,Rohan Patel,Chicago,Home Office,Central
+CUST-0135,Metro Labs,Los Angeles,Corporate,West
+CUST-0136,Emma Smith,Boston,Consumer,East
+CUST-0137,Pioneer Consulting,Denver,Corporate,West
+CUST-0138,Arjun Walker,Seattle,Consumer,West
+CUST-0139,Mason Wilson,San Francisco,Consumer,West
+CUST-0140,Harbor Group,Philadelphia,Corporate,East
+CUST-0141,Silverline Consulting,Minneapolis,Corporate,Central
+CUST-0142,Vertex Partners,Detroit,Corporate,Central
+CUST-0143,David Taylor,Dallas,Consumer,Central
+CUST-0144,Daniel Lee,Atlanta,Home Office,South
+CUST-0145,Bright Group,Seattle,Small Business,West
+CUST-0146,Grace Smith,Los Angeles,Consumer,West
+CUST-0147,Liam Garcia,Atlanta,Consumer,South
+CUST-0148,Lucas Smith,Philadelphia,Consumer,East
+CUST-0149,Granite Industries,Boston,Small Business,East
+CUST-0150,Pioneer Consulting,New York,Corporate,East
+CUST-0151,Liam Clark,San Francisco,Home Office,West
+CUST-0152,Horizon Partners,Seattle,Corporate,West
+CUST-0153,Vertex Solutions,Seattle,Corporate,West
+CUST-0154,Ethan White,Los Angeles,Consumer,West
+CUST-0155,David Anderson,Houston,Home Office,South
+CUST-0156,Grace Taylor,Miami,Consumer,South
+CUST-0157,Grace Harris,Los Angeles,Consumer,West
+CUST-0158,Priya Miller,Los Angeles,Consumer,West
+CUST-0159,Elijah Brown,Houston,Consumer,South
+CUST-0160,Bright Industries,San Francisco,Corporate,West
+CUST-0161,Grace Martin,Washington,Consumer,East
+CUST-0162,Keystone Industries,Dallas,Corporate,Central
+CUST-0163,Daniel Taylor,Washington,Consumer,East
+CUST-0164,Vertex Labs,Charlotte,Corporate,South
+CUST-0165,Cedar Systems,Miami,Corporate,South
+CUST-0166,Amelia Anderson,Miami,Consumer,South
+CUST-0167,Aarav Davis,Denver,Consumer,West
+CUST-0168,Zoe Sharma,Detroit,Consumer,Central
+CUST-0169,Elijah Walker,Philadelphia,Consumer,East
+CUST-0170,Cedar Labs,New York,Corporate,East
+CUST-0171,Harbor Consulting,Philadelphia,Small Business,East
+CUST-0172,Orion Systems,Dallas,Corporate,Central
+CUST-0173,Bright Systems,Atlanta,Small Business,South
+CUST-0174,Chloe Taylor,Atlanta,Consumer,South
+CUST-0175,Orion Consulting,San Francisco,Corporate,West
+CUST-0176,Nora Martin,Atlanta,Consumer,South
+CUST-0177,Aarav Johnson,Detroit,Consumer,Central
+CUST-0178,Apex Systems,Dallas,Corporate,Central
+CUST-0179,Sophia Wilson,Los Angeles,Home Office,West
+CUST-0180,Horizon Labs,Washington,Corporate,East
+CUST-0181,Bright Solutions,Houston,Small Business,South
+CUST-0182,Mia Walker,Philadelphia,Consumer,East
+CUST-0183,Apex Systems,Minneapolis,Small Business,Central
+CUST-0184,Daniel Walker,Chicago,Consumer,Central
+CUST-0185,Cedar Solutions,Dallas,Small Business,Central
+CUST-0186,Harper Harris,Detroit,Consumer,Central
+CUST-0187,Bright Partners,Miami,Corporate,South
+CUST-0188,Lakeside Systems,San Francisco,Small Business,West
+CUST-0189,Emma Garcia,Seattle,Consumer,West
+CUST-0190,Samuel Jackson,Boston,Consumer,East
+CUST-0191,Silverline Systems,Minneapolis,Small Business,Central
+CUST-0192,Mason Johnson,Seattle,Consumer,West
+CUST-0193,Granite Consulting,Houston,Small Business,South
+CUST-0194,Pioneer Group,Houston,Corporate,South
+CUST-0195,Lucas Brown,Seattle,Consumer,West
+CUST-0196,Apex Systems,San Francisco,Corporate,West
+CUST-0197,David Harris,Seattle,Home Office,West
+CUST-0198,Benjamin Davis,New York,Home Office,East
+CUST-0199,Isabella Taylor,Denver,Home Office,West
+CUST-0200,Granite Solutions,San Francisco,Corporate,West
+CUST-0201,Ava Patel,Boston,Consumer,East
+CUST-0202,Lakeside Partners,Washington,Corporate,East
+CUST-0203,Lakeside Labs,Dallas,Corporate,Central
+CUST-0204,Orion Consulting,Dallas,Small Business,Central
+CUST-0205,Ava Anderson,Detroit,Consumer,Central
+CUST-0206,Emma Harris,Minneapolis,Home Office,Central
+CUST-0207,David Clark,Seattle,Consumer,West
+CUST-0208,Emma Anderson,New York,Consumer,East
+CUST-0209,Horizon Group,Los Angeles,Corporate,West
+CUST-0210,Olivia Harris,New York,Consumer,East
+CUST-0211,Nora Miller,Detroit,Consumer,Central
+CUST-0212,Mia Garcia,Los Angeles,Consumer,West
+CUST-0213,Emma Taylor,Miami,Consumer,South
+CUST-0214,Harbor Labs,Denver,Corporate,West
+CUST-0215,Ethan Miller,Atlanta,Consumer,South
+CUST-0216,Bright Group,Los Angeles,Corporate,West
+CUST-0217,James Sharma,San Francisco,Home Office,West
+CUST-0218,Priya Thomas,Chicago,Consumer,Central
+CUST-0219,Liam Sharma,Washington,Home Office,East
+CUST-0220,Ava White,Philadelphia,Consumer,East
+CUST-0221,Northwind Consulting,Philadelphia,Corporate,East
+CUST-0222,Lakeside Labs,Philadelphia,Small Business,East
+CUST-0223,Orion Industries,Boston,Small Business,East
+CUST-0224,Bright Systems,Atlanta,Corporate,South
+CUST-0225,Daniel Martin,Houston,Consumer,South
+CUST-0226,Vertex Group,Chicago,Corporate,Central
+CUST-0227,Henry Smith,Denver,Consumer,West
+CUST-0228,Aarav White,Los Angeles,Consumer,West
+CUST-0229,Vertex Industries,Dallas,Small Business,Central
+CUST-0230,Vertex Partners,Houston,Corporate,South
+CUST-0231,Blue Ridge Partners,Washington,Corporate,East
+CUST-0232,Harper Walker,Houston,Consumer,South
+CUST-0233,Pioneer Solutions,Atlanta,Corporate,South
+CUST-0234,Metro Partners,Atlanta,Corporate,South
+CUST-0235,Priya Anderson,New York,Consumer,East
+CUST-0236,Vertex Partners,Chicago,Small Business,Central
+CUST-0237,Grace Lee,Denver,Consumer,West
+CUST-0238,Bright Labs,Detroit,Corporate,Central
+CUST-0239,Granite Labs,Detroit,Small Business,Central
+CUST-0240,Granite Systems,Atlanta,Corporate,South
+CUST-0241,Pioneer Labs,Boston,Small Business,East
+CUST-0242,Arjun Jackson,Boston,Home Office,East
+CUST-0243,Lucas Clark,Detroit,Consumer,Central
+CUST-0244,Northwind Systems,Washington,Small Business,East
+CUST-0245,Lakeside Industries,Philadelphia,Corporate,East
+CUST-0246,Lakeside Solutions,Seattle,Corporate,West
+CUST-0247,Orion Labs,Detroit,Small Business,Central
+CUST-0248,Blue Ridge Systems,Charlotte,Small Business,South
+CUST-0249,Arjun White,Boston,Consumer,East
+CUST-0250,Aarav Martin,Atlanta,Consumer,South
+CUST-0251,Elijah Miller,Miami,Consumer,South
+CUST-0252,Keystone Solutions,Seattle,Corporate,West
+CUST-0253,Blue Ridge Partners,Miami,Corporate,South
+CUST-0254,Mia Miller,Los Angeles,Consumer,West
+CUST-0255,Aarav Clark,Minneapolis,Consumer,Central
+CUST-0256,Bright Consulting,Washington,Small Business,East
+CUST-0257,Nora Patel,Boston,Consumer,East
+CUST-0258,Harper Johnson,Los Angeles,Consumer,West
+CUST-0259,Sophia Jackson,Seattle,Home Office,West
+CUST-0260,James Johnson,Boston,Consumer,East
+CUST-0261,Horizon Systems,Chicago,Small Business,Central
+CUST-0262,Nora Anderson,Houston,Home Office,South
+CUST-0263,Ethan Anderson,Boston,Consumer,East
+CUST-0264,Blue Ridge Group,Atlanta,Corporate,South
+CUST-0265,Priya Patel,New York,Consumer,East
+CUST-0266,Lakeside Industries,San Francisco,Small Business,West
+CUST-0267,Blue Ridge Industries,Los Angeles,Corporate,West
+CUST-0268,Chloe Wilson,New York,Home Office,East
+CUST-0269,Mia Garcia,Houston,Consumer,South
+CUST-0270,Lakeside Solutions,Boston,Corporate,East
+CUST-0271,Summit Industries,Philadelphia,Small Business,East
+CUST-0272,Lakeside Industries,Los Angeles,Corporate,West
+CUST-0273,Olivia Walker,New York,Consumer,East
+CUST-0274,Metro Partners,Detroit,Corporate,Central
+CUST-0275,Lakeside Labs,San Francisco,Corporate,West
+CUST-0276,Emma Smith,Boston,Home Office,East
+CUST-0277,Mia Anderson,Charlotte,Consumer,South
+CUST-0278,Ethan Davis,New York,Consumer,East
+CUST-0279,Zoe Thomas,Houston,Consumer,South
+CUST-0280,Cedar Consulting,Los Angeles,Corporate,West
+CUST-0281,Horizon Industries,Miami,Small Business,South
+CUST-0282,James Jackson,Boston,Home Office,East
+CUST-0283,Olivia Harris,Philadelphia,Consumer,East
+CUST-0284,Keystone Industries,Chicago,Small Business,Central
+CUST-0285,Bright Consulting,Charlotte,Corporate,South
+CUST-0286,Aarav Lee,Houston,Consumer,South
+CUST-0287,Priya Patel,Denver,Consumer,West
+CUST-0288,Elijah Thomas,San Francisco,Home Office,West
+CUST-0289,Vertex Consulting,Minneapolis,Corporate,Central
+CUST-0290,Amelia Taylor,San Francisco,Home Office,West
+CUST-0291,Orion Industries,Philadelphia,Corporate,East
+CUST-0292,Olivia White,Seattle,Home Office,West
+CUST-0293,Granite Consulting,Houston,Corporate,South
+CUST-0294,Isabella White,Atlanta,Consumer,South
+CUST-0295,Summit Industries,Seattle,Corporate,West
+CUST-0296,Harbor Partners,Atlanta,Corporate,South
+CUST-0297,Cedar Labs,San Francisco,Corporate,West
+CUST-0298,Summit Solutions,Philadelphia,Corporate,East
+CUST-0299,Samuel Miller,Dallas,Consumer,Central
+CUST-0300,Northwind Industries,Chicago,Small Business,Central
+CUST-0301,Samuel Garcia,Dallas,Consumer,Central
+CUST-0302,Summit Systems,Washington,Corporate,East
+CUST-0303,Silverline Consulting,Washington,Corporate,East
+CUST-0304,David Miller,Minneapolis,Consumer,Central
+CUST-0305,Harper Davis,San Francisco,Home Office,West
+CUST-0306,Evergreen Consulting,Washington,Corporate,East
+CUST-0307,Summit Systems,Dallas,Corporate,Central
+CUST-0308,Lakeside Consulting,San Francisco,Corporate,West
+CUST-0309,Henry Brown,Detroit,Consumer,Central
+CUST-0310,Metro Systems,Charlotte,Small Business,South
+CUST-0311,Northwind Industries,Chicago,Small Business,Central
+CUST-0312,James Thomas,Seattle,Consumer,West
+CUST-0313,Priya Anderson,Boston,Consumer,East
+CUST-0314,Pioneer Group,Washington,Small Business,East
+CUST-0315,Olivia Miller,Boston,Consumer,East
+CUST-0316,Chloe Jackson,Charlotte,Consumer,South
+CUST-0317,Priya Clark,Boston,Consumer,East
+CUST-0318,Northwind Group,Philadelphia,Corporate,East
+CUST-0319,Elijah Smith,Charlotte,Home Office,South
+CUST-0320,Noah Moore,Dallas,Consumer,Central
+CUST-0321,Ananya Martin,Minneapolis,Consumer,Central
+CUST-0322,Summit Partners,Seattle,Corporate,West
+CUST-0323,Apex Systems,Chicago,Corporate,Central
+CUST-0324,Nora Jackson,Seattle,Consumer,West
+CUST-0325,Mason Moore,Houston,Consumer,South
+CUST-0326,Cedar Industries,Boston,Corporate,East
+CUST-0327,Metro Industries,Dallas,Small Business,Central
+CUST-0328,Cedar Industries,Denver,Small Business,West
+CUST-0329,Mason Johnson,Seattle,Home Office,West
+CUST-0330,Samuel Miller,Philadelphia,Consumer,East
+CUST-0331,Ethan Sharma,New York,Consumer,East
+CUST-0332,Priya Miller,Minneapolis,Consumer,Central
+CUST-0333,Aarav Johnson,Houston,Consumer,South
+CUST-0334,Lakeside Labs,Charlotte,Corporate,South
+CUST-0335,Benjamin White,Philadelphia,Consumer,East
+CUST-0336,Bright Labs,Dallas,Corporate,Central
+CUST-0337,Arjun Brown,Seattle,Consumer,West
+CUST-0338,Ethan Harris,Chicago,Consumer,Central
+CUST-0339,Olivia Martin,New York,Consumer,East
+CUST-0340,Mia Clark,Atlanta,Consumer,South
+CUST-0341,Ava Lee,Denver,Consumer,West
+CUST-0342,Nora Thomas,Houston,Consumer,South
+CUST-0343,Sophia White,Chicago,Consumer,Central
+CUST-0344,Silverline Group,Seattle,Small Business,West
+CUST-0345,Zoe Thomas,Boston,Consumer,East
+CUST-0346,Harbor Partners,Washington,Corporate,East
+CUST-0347,Summit Group,Charlotte,Corporate,South
+CUST-0348,Mason Moore,Seattle,Consumer,West
+CUST-0349,Lucas Sharma,Chicago,Consumer,Central
+CUST-0350,Northwind Industries,Houston,Corporate,South
+CUST-0351,Lakeside Labs,Charlotte,Corporate,South
+CUST-0352,David Moore,Philadelphia,Consumer,East
+CUST-0353,Apex Partners,Washington,Corporate,East
+CUST-0354,Blue Ridge Labs,New York,Corporate,East
+CUST-0355,Northwind Group,Boston,Small Business,East
+CUST-0356,Lucas Miller,Boston,Consumer,East
+CUST-0357,Henry Lee,Chicago,Consumer,Central
+CUST-0358,Zoe Smith,New York,Consumer,East
+CUST-0359,Ava Lee,Dallas,Consumer,Central
+CUST-0360,Granite Partners,Dallas,Corporate,Central
+CUST-0361,Blue Ridge Group,Boston,Corporate,East
+CUST-0362,Orion Systems,Los Angeles,Small Business,West
+CUST-0363,Silverline Labs,Miami,Corporate,South
+CUST-0364,Nora Harris,Seattle,Consumer,West
+CUST-0365,Ethan Patel,Washington,Consumer,East
+CUST-0366,Blue Ridge Consulting,Miami,Corporate,South
+CUST-0367,Horizon Consulting,San Francisco,Corporate,West
+CUST-0368,Zoe Harris,Miami,Consumer,South
+CUST-0369,Pioneer Labs,San Francisco,Corporate,West
+CUST-0370,Evelyn Clark,San Francisco,Consumer,West
+CUST-0371,Isabella Patel,Seattle,Consumer,West
+CUST-0372,Ananya Harris,Seattle,Consumer,West
+CUST-0373,Harper Martin,Dallas,Consumer,Central
+CUST-0374,Metro Systems,Los Angeles,Corporate,West
+CUST-0375,Emma Walker,Charlotte,Consumer,South
+CUST-0376,Amelia Walker,Philadelphia,Consumer,East
+CUST-0377,Lucas White,Los Angeles,Consumer,West
+CUST-0378,Lakeside Labs,Los Angeles,Corporate,West
+CUST-0379,Samuel Lee,Dallas,Consumer,Central
+CUST-0380,Mia Jackson,Los Angeles,Consumer,West
+CUST-0381,Northwind Labs,Chicago,Corporate,Central
+CUST-0382,Orion Industries,Houston,Small Business,South
+CUST-0383,Silverline Group,Los Angeles,Small Business,West
+CUST-0384,Blue Ridge Partners,Minneapolis,Corporate,Central
+CUST-0385,Metro Group,Charlotte,Corporate,South
+CUST-0386,Mia Lee,Denver,Consumer,West
+CUST-0387,Ananya Miller,Atlanta,Consumer,South
+CUST-0388,Lakeside Labs,Boston,Corporate,East
+CUST-0389,Elijah Jackson,Chicago,Consumer,Central
+CUST-0390,Mia Anderson,Detroit,Consumer,Central
+CUST-0391,Priya Johnson,Seattle,Consumer,West
+CUST-0392,Ava Taylor,Denver,Consumer,West
+CUST-0393,Cedar Systems,Los Angeles,Small Business,West
+CUST-0394,Blue Ridge Systems,Minneapolis,Small Business,Central
+CUST-0395,Pioneer Solutions,Los Angeles,Corporate,West
+CUST-0396,Benjamin Jackson,Houston,Home Office,South
+CUST-0397,Harper Walker,Detroit,Consumer,Central
+CUST-0398,Apex Systems,Houston,Small Business,South
+CUST-0399,Metro Partners,Philadelphia,Small Business,East
+CUST-0400,Silverline Consulting,Miami,Corporate,South

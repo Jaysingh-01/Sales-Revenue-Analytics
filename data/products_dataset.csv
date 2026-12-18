@@ -1,21 +1,25 @@
-Product_ID,Product_Name,Category,Price
-PROD-001,Monitor,Electronics,79.5
-PROD-002,Keyboard,Electronics,196.41
-PROD-003,Mouse,Electronics,55.68
-PROD-004,Docking Station,Electronics,28.0
-PROD-005,Headphones,Electronics,158.59
-PROD-006,Binder,Office Supplies,41.31
-PROD-007,Paper Pack,Office Supplies,20.58
-PROD-008,Pens Set,Office Supplies,25.91
-PROD-009,Stapler,Office Supplies,34.24
-PROD-010,Desk Organizer,Office Supplies,7.16
-PROD-011,Ergonomic Chair,Furniture,431.18
-PROD-012,Desk Lamp,Furniture,408.07
-PROD-013,Standing Desk,Furniture,176.53
-PROD-014,Bookcase,Furniture,85.66
-PROD-015,Filing Cabinet,Furniture,425.37
-PROD-016,Cloud Server License,Technology,475.68
-PROD-017,Biometric Scanner,Technology,500.6
-PROD-018,WAF Router,Technology,594.58
-PROD-019,Backup Drive,Technology,550.3
-PROD-020,IP Phone,Technology,763.53
+Product_ID,Product_Name,Category,Sub_Category,Price,Unit_Cost
+PROD-001,27-inch Monitor,Electronics,Displays,289.0,201.0
+PROD-002,Mechanical Keyboard,Electronics,Peripherals,119.0,64.0
+PROD-003,Wireless Mouse,Electronics,Peripherals,39.0,17.5
+PROD-004,Docking Station,Electronics,Peripherals,189.0,128.0
+PROD-005,Noise-Cancelling Headphones,Electronics,Audio,249.0,151.0
+PROD-006,Webcam HD,Electronics,Peripherals,79.0,49.0
+PROD-007,Ring Binder,Office Supplies,Binders,6.5,2.4
+PROD-008,Copy Paper (5 reams),Office Supplies,Paper,32.0,23.5
+PROD-009,Gel Pens Set,Office Supplies,Writing,12.0,4.1
+PROD-010,Heavy-Duty Stapler,Office Supplies,Fasteners,24.0,11.0
+PROD-011,Desk Organizer,Office Supplies,Storage,29.0,13.0
+PROD-012,Label Printer,Office Supplies,Machines,149.0,118.0
+PROD-013,Ergonomic Chair,Furniture,Chairs,429.0,268.0
+PROD-014,LED Desk Lamp,Furniture,Lighting,59.0,31.0
+PROD-015,Standing Desk,Furniture,Tables,649.0,574.0
+PROD-016,Bookcase,Furniture,Storage,219.0,162.0
+PROD-017,Filing Cabinet,Furniture,Storage,279.0,187.0
+PROD-018,Conference Table,Furniture,Tables,1199.0,1032.0
+PROD-019,Cloud Server License,Technology,Software,499.0,145.0
+PROD-020,Biometric Scanner,Technology,Security,349.0,236.0
+PROD-021,Business Router,Technology,Networking,399.0,262.0
+PROD-022,Backup Drive 4TB,Technology,Storage,159.0,104.0
+PROD-023,IP Desk Phone,Technology,Phones,189.0,117.0
+PROD-024,Laser Printer,Technology,Machines,549.0,437.0

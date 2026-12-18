@@ -1,4 +1,10 @@
-from pathlib import Path
+"""Command-line entry point: rebuild the database and print a KPI summary.
+
+Usage:
+    python run_analysis.py              # clean existing CSVs and rebuild sales.db
+    python run_analysis.py --regenerate # create a fresh synthetic dataset first
+"""
+import argparse
 
 from src.analytics import (
     calculate_kpis,
@@ -7,19 +13,21 @@ from src.analytics import (
     regional_performance,
     segment_performance,
     top_products,
+    yearly_summary,
 )
-from src.data_cleaner import build_master_dataset, clean_transactions
-from src.data_loader import load_all_datasets
+from src.config import DASHBOARD_IMAGE
+from src.pipeline import run_etl
 from src.visualizations import create_dashboard
 
-PROJECT_ROOT = Path(__file__).resolve().parent
-OUTPUT_DIR = PROJECT_ROOT / "outputs"
 
+def run_pipeline(regenerate: bool = False) -> dict:
+    if regenerate:
+        from src.generate_data import generate_synthetic_data
 
-def run_pipeline() -> dict:
-    datasets = load_all_datasets()
-    df_tx = clean_transactions(datasets["transactions"], datasets["products"])
-    df_master = build_master_dataset(df_tx, datasets["customers"], datasets["products"])
+        generate_synthetic_data()
+
+    result = run_etl()
+    df_master = result["master"]
 
     kpis = calculate_kpis(df_master)
     monthly = monthly_performance(df_master)
@@ -27,50 +35,38 @@ def run_pipeline() -> dict:
     regional = regional_performance(df_master)
     segment = segment_performance(df_master)
     products = top_products(df_master)
+    dashboard_path = create_dashboard(df_master, monthly, category, regional, DASHBOARD_IMAGE)
 
-    dashboard_path = create_dashboard(
-        df_master,
-        monthly,
-        category,
-        regional,
-        OUTPUT_DIR / "corporate_sales_dashboard.png",
-    )
-
-    df_master.to_csv(OUTPUT_DIR / "master_analytical_dataset.csv", index=False)
-
-    print("=" * 50)
-    print("Sales & Revenue Analytics Dashboard")
-    print("=" * 50)
-    print("\n--- Executive KPI Summary ---")
-    for key, value in kpis.items():
-        if "Revenue" in key or "Profit" in key or "Value" in key:
-            print(f"{key}: ${value:,.2f}" if isinstance(value, float) else f"{key}: {value:,}")
-        elif "%" in key:
-            print(f"{key}: {value:.2f}%")
-        else:
-            print(f"{key}: {value:,}")
-
-    print("\n--- Top 5 Products by Revenue ---")
-    print(products.head().to_string(index=False))
-
-    print("\n--- Revenue by Customer Segment ---")
-    print(segment.to_string(index=False))
-
-    print(f"\nDashboard saved to: {dashboard_path}")
-    print(f"Master dataset saved to: {OUTPUT_DIR / 'master_analytical_dataset.csv'}")
+    print("=" * 56)
+    print("Sales & Revenue Analytics - pipeline summary")
+    print("=" * 56)
+    print("\nData quality")
+    for key, value in result["quality_report"].items():
+        print(f"  {key.replace('_', ' '):<28}{value:>10,}")
+    print("\nKPIs (full history)")
+    print(f"  Total revenue               ${kpis['revenue']:>14,.2f}")
+    print(f"  Total profit                ${kpis['profit']:>14,.2f}")
+    print(f"  Total orders                {kpis['orders']:>15,}")
+    print(f"  Average order value         ${kpis['aov']:>14,.2f}")
+    print(f"  Units sold                  {kpis['units']:>15,}")
+    print(f"  Profit margin               {kpis['margin']:>14.2f}%")
+    print("\nYearly summary")
+    print(yearly_summary(df_master).round(2).to_string(index=False))
+    print("\nTop 5 products by revenue")
+    print(products.head()[["Product_Name", "Category", "Revenue", "Margin"]].round(2).to_string(index=False))
+    print("\nRevenue by segment")
+    print(segment[["Segment", "Revenue", "Share"]].round(2).to_string(index=False))
+    print(f"\nDatabase:        {result['db_path']}")
+    print(f"Static report:   {dashboard_path}")
     print("\nPipeline completed successfully.")
-
     return {
-        "kpis": kpis,
-        "monthly": monthly,
-        "category": category,
-        "regional": regional,
-        "segment": segment,
-        "products": products,
-        "master": df_master,
+        "kpis": kpis, "monthly": monthly, "category": category, "regional": regional,
+        "segment": segment, "products": products, "master": df_master,
         "dashboard_path": dashboard_path,
     }
 
 
 if __name__ == "__main__":
-    run_pipeline()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--regenerate", action="store_true", help="regenerate synthetic data")
+    run_pipeline(parser.parse_args().regenerate)

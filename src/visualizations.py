@@ -57,8 +57,10 @@ def create_dashboard(
         fontweight="bold",
         pad=12,
     )
-    axes[0, 0].set_xticks(range(len(monthly_perf["Year_Month"])))
-    axes[0, 0].set_xticklabels(monthly_perf["Year_Month"], rotation=45, ha="right")
+    step = max(1, len(monthly_perf) // 12)
+    tick_pos = list(range(0, len(monthly_perf), step))
+    axes[0, 0].set_xticks(tick_pos)
+    axes[0, 0].set_xticklabels(monthly_perf["Year_Month"].iloc[tick_pos], rotation=45, ha="right")
     axes[0, 0].set_ylabel("Financial Volume ($)")
     axes[0, 0].legend(loc="upper left")
 
